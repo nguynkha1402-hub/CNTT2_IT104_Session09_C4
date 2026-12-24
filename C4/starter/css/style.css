@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: "Barlow", sans-serif;
+  background-color: #faf6ea;
+  color: #1f1b10;
+}
+
+.site-header {
+  background-color: #241d0d;
+  padding: 18px 32px;
+}
+
+.site-name {
+  margin: 0;
+  color: #e5b238;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+main {
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 36px;
+}
+
+.price-list {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #dfd5b8;
+}
+
+.service {
+  margin: 0;
+}
+
+.price {
+  margin: 0;
+  color: #e5b238;
+  font-weight: 700;
+}
+
+h2 {
+  margin: 0 0 18px;
+  font-size: 26px;
+}
+
+.contact-bar {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.contact-bar li {
+  list-style: none;
+}
+
+.contact-bar a {
+  padding: 10px 12px;
+  background-color: #241d0d;
+  color: #e5b238;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+footer {
+  background-color: #efe2be;
+  padding: 18px 32px;
+  color: #3a311c;
+}
